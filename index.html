@@ -42,8 +42,13 @@
         font-weight: var(--font-weight-regular);
         line-height: 1.6;
         color: var(--navy-950);
-        background-color: var(--gray-100);
+        background-color: var(--blue-600);
         min-height: 100vh;
+
+	background-image: url("bg-pattern-top.svg"),url("bg-pattern-bottom.svg");
+	background-repeat: no-repeat;
+	background-size: 600px 600px;
+	background-position: calc(100% - 200px) calc(100% - 350px), calc(100% + 350px) calc(100% + 200px);
       }
 
       main {
@@ -59,7 +64,7 @@
       }
 
       .container {
-        width: 90%;
+        width: 85%;
         margin: 0 auto;
         background-color: white;
         border-radius: 12px;
