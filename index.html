@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -45,10 +45,12 @@
         background-color: var(--blue-600);
         min-height: 100vh;
 
-	background-image: url("bg-pattern-top.svg"),url("bg-pattern-bottom.svg");
-	background-repeat: no-repeat;
-	background-size: 600px 600px;
-	background-position: calc(100% - 200px) calc(100% - 350px), calc(100% + 350px) calc(100% + 200px);
+        background-image: url("bg-pattern-top.svg"),
+          url("bg-pattern-bottom.svg");
+        background-repeat: no-repeat;
+        background-size: 600px 600px;
+        background-position: calc(100% - 200px) calc(100% - 350px),
+          calc(100% + 350px) calc(100% + 200px);
       }
 
       main {
@@ -91,6 +93,7 @@
       h1 {
         color: var(--navy-950);
         font-weight: var(--font-weight-bold);
+        font-size: clamp(1.5rem, 1.2359rem + 1.1268vw, 2.25rem);
       }
 
       p {
